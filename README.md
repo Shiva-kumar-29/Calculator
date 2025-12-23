@@ -1,9 +1,9 @@
 
-## 🧮 Simple Calculator
+##  Simple Calculator
 
 A **Simple Calculator** web application built using **HTML**, **CSS**, and **JavaScript**. This project performs basic arithmetic operations and is designed with a clean and responsive user interface, making it suitable for beginners learning front-end web development.
 
-### 🚀 Features
+###  Features
 
 * Addition, Subtraction, Multiplication, and Division
 * Clear (AC) functionality
@@ -11,13 +11,13 @@ A **Simple Calculator** web application built using **HTML**, **CSS**, and **Jav
 * Real-time display of inputs and results
 
 
-### 🛠️ Technologies Used
+###  Technologies Used
 
 * **HTML** – Structure of the calculator
 * **CSS** – Styling and layout
 * **JavaScript** – Logic and functionality
 
-### 📂 Project Structure
+###  Project Structure
 
 ```
 ├── index.html
@@ -29,7 +29,7 @@ A **Simple Calculator** web application built using **HTML**, **CSS**, and **Jav
 
 Open `index.html` in your browser to see the calculator in action.
 
-### 🎯 Purpose
+###  Purpose
 
 This project is created to practice and demonstrate basic concepts of:
 
@@ -37,13 +37,13 @@ This project is created to practice and demonstrate basic concepts of:
 * Event handling in JavaScript
 * UI styling with CSS
 
-### ✅ How to Use
+###  How to Use
 
 1. Clone the repository
 2. Open `index.html` in any modern web browser
 3. Start calculating!
 
-### 📌 Future Improvements
+###  Future Improvements
 
 * Keyboard input support
 * Advanced operations (square root, percentage, etc.)
